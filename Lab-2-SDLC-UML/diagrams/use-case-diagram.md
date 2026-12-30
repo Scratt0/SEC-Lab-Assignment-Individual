@@ -1,32 +1,21 @@
-
 # Use Case Diagram: Library Management System
 
-## Actors
-- Librarian
-- Member
-
-## Use Cases
-- Borrow Book
-- Return Book
-- Search Catalog
-- Add Book
-
-```mermaid
-flowchart LR
-    L[Librarian]
-    M[Member]
-
-    subgraph LMS[Library Management System]
-        A((Borrow Book))
-        B((Return Book))
-        C((Search Catalog))
-        D((Add Book))
-    end
-
-    M --- A
-    M --- B
-    M --- C
-    L --- A
-    L --- B
-    L --- D
+```plantuml
+@startuml
+left to right direction
+actor Member
+actor Librarian
+rectangle "Library Management System" {
+  usecase "Borrow Book" as UC1
+  usecase "Return Book" as UC2
+  usecase "Search Catalog" as UC3
+  usecase "Add Book" as UC4
+}
+Member -- UC1
+Member -- UC2
+Member -- UC3
+Librarian -- UC1
+Librarian -- UC2
+Librarian -- UC4
+@enduml
 ```

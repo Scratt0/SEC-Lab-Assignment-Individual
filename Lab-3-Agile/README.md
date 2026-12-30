@@ -2,13 +2,13 @@
 
 ## 1. Introduction
 
-Our group selected Scrum as the Agile framework for developing a mock e-commerce application.
+This exercise explores Agile methodology using Scrum as the selected framework for a mock e-commerce application.
 
 The application allows customers to browse products, search for items, add products to a shopping cart, and place orders.
 
 ## 2. Agile Values
 
-Our team follows the four Agile values:
+The four Agile values are:
 
 1. Individuals and interactions over processes and tools.
 2. Working software over comprehensive documentation.
@@ -17,9 +17,9 @@ Our team follows the four Agile values:
 
 ## 3. Selected Agile Framework: Scrum
 
-We selected Scrum because it encourages teamwork, continuous feedback, and incremental development.
+Scrum was selected because it encourages collaboration, continuous feedback, and incremental development.
 
-Our Scrum activities include:
+The main Scrum activities include:
 - Sprint Planning
 - Daily Scrum
 - Sprint Review
@@ -27,7 +27,7 @@ Our Scrum activities include:
 
 ## 4. User Stories
 
-We developed the following seven user stories.
+The following seven user stories were developed for the mock e-commerce application.
 
 | ID | User Story |
 |---|---|
@@ -50,7 +50,7 @@ We developed the following seven user stories.
 
 ## 6. Task Breakdown and Estimation
 
-We estimated tasks using story points.
+Tasks were estimated using story points.
 
 | User Story | Tasks | Estimate |
 |---|---|---|
@@ -62,29 +62,21 @@ We estimated tasks using story points.
 | US06 | Create checkout page; validate order; save order | 8 |
 | US07 | Create product management interface; add, edit, and remove products | 5 |
 
-## 7. Team Roles and Responsibilities
+## 7. Scrum Roles and Responsibilities
 
-Our team consists of five members.
+For this exercise, the Scrum roles are considered within the simulated project.
 
-| Member | Responsibility |
+| Role | Responsibility |
 |---|---|
-| hubi10mess-sys | Product Owner |
-| Scratt0 | Scrum Master |
-| gedewon9-sketch | Developer |
-| sebsbehenok-png | Developer |
-| Member 5 | Developer and Tester |
-
-The Product Owner manages requirements and prioritizes the backlog.
-
-The Scrum Master coordinates the process and helps remove obstacles.
-
-Developers work on implementation, testing, and documentation.
+| Product Owner | Defines product goals and prioritizes the product backlog. |
+| Scrum Master | Facilitates Scrum activities and helps remove obstacles. |
+| Developers | Design, build, and test the application. |
 
 ## 8. Sprint Planning
 
-We planned a one-week sprint.
+A one-week sprint was planned.
 
-Sprint Goal: Develop the basic customer shopping experience.
+**Sprint Goal:** Develop the basic customer shopping experience.
 
 Selected Sprint Backlog:
 - US01: Customer registration
@@ -92,34 +84,33 @@ Selected Sprint Backlog:
 - US03: Browse products
 - US05: Shopping cart
 
-The team will divide these stories into smaller tasks, assign responsibilities, and track progress using a Scrum board.
+The selected stories are divided into smaller tasks and organized according to priority.
 
 ## 9. Scrum Board
 
-Our proposed Scrum board contains four columns:
+The proposed Scrum board contains four columns:
 
 | Backlog | To Do | In Progress | Done |
 |---|---|---|---|
 | US04 | US01 | - | - |
 | US06 | US02 | - | - |
 | US07 | US03 | - | - |
-| | US05 | - | - |
+| - | US05 | - | - |
 
 Tasks move across the board as work progresses.
 
 ## 10. Sprint Review
 
-At the end of the sprint, the team presents completed functionality to stakeholders and collects feedback.
-
-The review checks whether the sprint goal was achieved and identifies improvements for the next sprint.
+The sprint review evaluates completed work against the sprint goal. Stakeholder feedback is considered to identify improvements and changes for the next sprint.
 
 ## 11. Sprint Retrospective
 
-The team discusses:
-- What went well: Team collaboration and task organization.
-- What did not go well: Possible delays and unclear task responsibilities.
-- What to improve: Better communication, regular progress updates, and earlier testing.
+The retrospective considers:
+
+- What went well: Clear task organization and prioritization.
+- What could be improved: Better estimation and earlier testing.
+- Action points: Improve task breakdown, communication, and progress tracking.
 
 ## 12. Conclusion
 
-This exercise demonstrated how Agile and Scrum help teams organize software development through collaboration, prioritization, iterative work, and continuous improvement.
+This exercise demonstrated how Agile and Scrum organize software development through user stories, prioritization, sprint planning, task estimation, and continuous improvement.

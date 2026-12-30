@@ -1,13 +1,18 @@
 # Introduction to Software Engineering and Computing
-## Group Lab Assignment
 
-This repository contains the practical work for the
-Introduction to Software Engineering and Computing course.
+## Individual Lab Assignment
 
-## Labs
+**Student:** A3E  
+**GitHub:** Scratt0  
+**Course:** Introduction to Software Engineering and Computing
+
+This repository contains my practical exercises covering the three
+laboratory topics assigned in the course.
+
+## Lab Exercises
 
 ### Lab 1: Version Control Systems
-- Git and GitHub
+- Git and GitHub setup
 - Repository management
 - Commits and branches
 - Pull requests and collaboration
@@ -15,33 +20,25 @@ Introduction to Software Engineering and Computing course.
 ### Lab 2: Software Engineering Tools and SDLC
 - Software Development Life Cycle
 - UML diagrams
-- Code editors
-- Linters and code refactoring
+- Code editors and linters
+- ESLint configuration and code refactoring
 
 ### Lab 3: Agile Methodology
-- Agile principles
-- User stories
-- Sprint planning
-- Sprint review and retrospective
-
-## Group Members
-
-| No. | GitHub Username |
-|---|---|
-| 1 | hubi10mess-sys |
-| 2 | Scratt0 |
-| 3 | gedewon9-sketch |
-| 4 | sebsbehenok-png |
-| 5 | To be added |
+- Agile principles and values
+- Scrum framework
+- User stories and prioritization
+- Sprint planning and task estimation
+- Scrum board, review and retrospective
 
 ## Tools Used
 
-- Git
-- GitHub
-- Visual Studio Code
-- UML diagramming tool
+- Git and GitHub
+- Linux Mint Terminal
+- Node.js and npm
 - ESLint
+- Mermaid for UML diagrams
 
-## Course
+## Additional Submission
 
-Introduction to Software Engineering and Computing
+The repository also includes a separate lab report
+summarizing challenges encountered while completing the exercises.
